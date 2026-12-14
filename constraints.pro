@@ -4,7 +4,7 @@ requires_specific_version(DependencyIdent,  Version) :-
     (DependencyIdent, Version) = ('@temporalio/workflow', '1.8.6');
     (DependencyIdent, Version) = ('@temporalio/client', '1.8.6');
 
-    (DependencyIdent, Version) = ('effect', '3.12.1');
+    (DependencyIdent, Version) = ('effect', '3.22.6');
 
     (DependencyIdent, Version) = ('typescript', '5.7.2');
     (DependencyIdent, Version) = ('prettier', '2.8.8');
