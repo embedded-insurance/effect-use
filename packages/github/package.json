@@ -35,7 +35,7 @@
   },
   "dependencies": {
     "@octokit/rest": "^20.0.1",
-    "effect": "3.12.1"
+    "effect": "3.22.6"
   },
   "main": "dist/index.js"
 }

@@ -15,7 +15,7 @@
     "release": "yarn workspaces foreach --from '@effect-use/*' --no-private npm publish --tolerate-republish && yarn changeset tag"
   },
   "devDependencies": {
-    "@changesets/cli": "2.26.1",
+    "@changesets/cli": "2.31.1",
     "@temporalio/testing": "1.8.6",
     "@temporalio/worker": "1.8.6",
     "@types/jest": "^29.5.1",
@@ -25,7 +25,7 @@
     "rimraf": "^5.0.1",
     "ts-jest": "29.1.0",
     "ts-node": "10.9.1",
-    "turbo": "1.10.13",
+    "turbo": "2.11.14",
     "typescript": "5.7.2"
   },
   "engines": {
@@ -38,17 +38,19 @@
     "url": "https://github.com/embedded-insurance/effect-use.git"
   },
   "resolutions": {
-    "effect": "3.12.1",
+    "effect": "3.22.6",
     "@temporalio/activity": "1.8.6",
     "@temporalio/worker": "1.8.6",
     "@temporalio/workflow": "1.8.6",
-    "@temporalio/client": "1.8.6"
+    "@temporalio/client": "1.8.6",
+    "fast-xml-parser@4.1.2": "4.5.7",
+    "@grpc/grpc-js@~1.7.3": "1.14.7"
   },
   "publishConfig": {
     "access": "public"
   },
   "main": "dist/index.js",
   "dependencies": {
-    "effect": "3.12.1"
+    "effect": "3.22.6"
   }
 }

@@ -36,6 +36,6 @@
     "access": "public"
   },
   "dependencies": {
-    "effect": "3.12.1"
+    "effect": "3.22.6"
   }
 }
