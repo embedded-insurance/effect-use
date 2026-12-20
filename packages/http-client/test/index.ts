@@ -64,11 +64,14 @@ it('returns the error message returned by the server with the status code', asyn
     Effect.flatMap(({ http }) => http.get({ path: '/status/404/random' })),
     // A stub, not httpbin.org: the status text a live server sends is its own
     // choice (httpbin has sent both "NOT FOUND" and "Not Found").
-    Effect.provideService(HTTP.Fetch, (async () =>
-      new Response(null, {
-        status: 404,
-        statusText: 'NOT FOUND',
-      })) as typeof fetch),
+    Effect.provideService(
+      HTTP.Fetch,
+      (async () =>
+        new Response(null, {
+          status: 404,
+          statusText: 'NOT FOUND',
+        })) as typeof fetch
+    ),
     Effect.runPromiseExit
   )
   // @ts-expect-error
