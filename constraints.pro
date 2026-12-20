@@ -9,8 +9,8 @@ requires_specific_version(DependencyIdent,  Version) :-
     (DependencyIdent, Version) = ('typescript', '5.7.2');
     (DependencyIdent, Version) = ('prettier', '2.8.8');
 
-    (DependencyIdent, Version) = ('jest', '29.5.0');
-    (DependencyIdent, Version) = ('ts-jest', '29.1.0').
+    (DependencyIdent, Version) = ('jest', '30.5.2');
+    (DependencyIdent, Version) = ('ts-jest', '29.4.15').
 
 
 gen_enforced_dependency(WorkspaceCwd, DependencyIdent, DependencyRange2, DependencyType) :-
