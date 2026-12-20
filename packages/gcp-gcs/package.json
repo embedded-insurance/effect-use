@@ -4,7 +4,7 @@
   "packageManager": "yarn@3.5.1",
   "dependencies": {
     "@google-cloud/storage": "^6.10.1",
-    "effect": "3.12.1",
+    "effect": "3.22.6",
     "tmp": "^0.2.1"
   },
   "main": "dist/index.js",

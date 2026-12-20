@@ -35,7 +35,7 @@
   },
   "dependencies": {
     "@effect-use/http-client": "workspace:^",
-    "effect": "3.12.1"
+    "effect": "3.22.6"
   },
   "main": "dist/index.js"
 }
