@@ -1,5 +1,11 @@
 # @effect-use/gcp-logging
 
+## 6.0.1
+
+### Patch Changes
+
+- d006d7f: Use effect 3.22.6 (fixes GHSA advisories affecting effect <= 3.22.0)
+
 ## 6.0.0
 
 ### Major Changes

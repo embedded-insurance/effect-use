@@ -1,5 +1,13 @@
 # @effect-use/brex
 
+## 5.0.1
+
+### Patch Changes
+
+- d006d7f: Use effect 3.22.6 (fixes GHSA advisories affecting effect <= 3.22.0)
+- Updated dependencies [d006d7f]
+  - @effect-use/http-client@5.0.1
+
 ## 5.0.0
 
 ### Major Changes
