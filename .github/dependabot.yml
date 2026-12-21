@@ -1,0 +1,24 @@
+# Security updates only: the limit of 0 turns version updates off. Each entry groups its
+# security fixes into one PR, which agent-platform's dependabot-auto-merge sweep merges
+# when every update is a patch or minor and every check has passed.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ['*']
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ['*']
